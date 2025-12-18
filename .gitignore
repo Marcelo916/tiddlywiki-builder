@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Docker
+*.log
+*.pid
+*.pid.lock
+
+# VS Code
+.vscode/
+.history/
+.DS_Store
+
+# System
+Thumbs.db
+*.swp
+# local envs & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+
+# data/output (keep folders, not contents)
+data/*
+!data/.gitkeep
+site/*
+!site/.gitkeep
+
+# sqlite/db dumps
+*.sqlite
+*.db
+*.log
+# local envs & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+
+# data/output (keep folders, not contents)
+data/*
+!data/.gitkeep
+site/*
+!site/.gitkeep
+
+# sqlite/db dumps
+*.sqlite
+*.db
+*.log
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# large/local data
+data/*
+!data/.gitkeep
+site/*
+!site/.gitkeep
+
+# sqlite/db artifacts
+*.sqlite
+*.db
+*.log

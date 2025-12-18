@@ -1,0 +1,57 @@
+seeds:
+  # EN seeds
+  - https://en.wikipedia.org/wiki/Nanjing
+  - https://en.wikipedia.org/wiki/Category:Nanjing
+  - https://en.wikipedia.org/wiki/Category:Tourist_attractions_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:People_from_Nanjing
+  - https://en.wikipedia.org/wiki/Category:History_of_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Cuisine_of_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Universities_and_colleges_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Buildings_and_structures_in_Nanjing
+
+  - https://en.wikipedia.org/wiki/Category:Culture_of_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Transport_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Sports_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Education_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Geography_of_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Economy_of_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Organizations_based_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Companies_based_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Museums_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Parks_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Sports_venues_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Neighbourhoods_in_Nanjing   
+  - https://en.wikipedia.org/wiki/Category:Historic_sites_in_Nanjing
+  - https://en.wikipedia.org/wiki/Category:Mass_media_in_Nanjing
+
+  # ZH seed
+  - https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC
+
+include_patterns:  
+  - 'https://(?:en|zh)(?:[.]m)?[.]wikipedia[.]org/.*'
+  - '^https://(?:en|zh)(?:[.]m)?[.]wikipedia[.]org/wiki/Nanjing($|_)'
+  - '^https://zh(?:[.]m)?[.]wikipedia[.]org/wiki/%E5%8D%97%E4%BA%AC($|_)'
+  - '^https://en(?:[.]m)?[.]wikipedia[.]org/wiki/.*(Nanjing|_(in|of|from)_Nanjing)($|_)'
+  - '^https://en(?:[.]m)?[.]wikipedia[.]org/wiki/Category:([^:]*Nanjing[^:]*)$'
+  - '^https://zh(?:[.]m)?[.]wikipedia[.]org/wiki/Category:.*'
+  - '^https://en(?:[.]m)?[.]wikipedia[.]org/wiki/[^:]+$'
+  - '^https://zh(?:[.]m)?[.]wikipedia[.]org/wiki/[^:]+$'
+  - '^https://en(?:[.]m)?[.]wikipedia[.]org/w/index[.]php[?]title=Category:[^ ]+'
+  - '^https://zh(?:[.]m)?[.]wikipedia[.]org/w/index[.]php[?]title=Category:[^ ]+'
+
+
+exclude_patterns:
+  - '^https://(?:en|zh)(?:[.]m)?[.]wikipedia[.]org/wiki/(Talk:|File:|Help:|Special:|Template:|Portal:).*'  
+  - '[.](jpg|jpeg|png|gif|svg|pdf)$'
+  - '#'
+  - 'action=edit'
+
+respect_robots: false
+
+rate_limit:
+  per_host_rps: 2
+  max_parallel: 8
+
+limits:
+  max_pages: 900
+  max_depth: 3
